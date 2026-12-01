@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "kind": "skills",
+  "config": "/Users/kyovo/Coding/Projects/pollen/test-pollen/pollen.yaml",
+  "entries": {
+    "given-when-then-tests": {
+      "repo": "git@github.com:koimiyovo/claude-skills.git",
+      "revision": "677070e5e1423fe403def5f7fac6dbc0b4b5c7b5",
+      "commit": "677070e5e1423fe403def5f7fac6dbc0b4b5c7b5",
+      "sourcePath": "skills/given-when-then-tests",
+      "checksum": "sha256:c935e15d9238ed192c356e70429af4d62112d519dcf5ab6f13b378ca2e27b513"
+    },
+    "hexagonal-architecture": {
+      "repo": "git@github.com:koimiyovo/claude-skills.git",
+      "revision": "677070e5e1423fe403def5f7fac6dbc0b4b5c7b5",
+      "commit": "677070e5e1423fe403def5f7fac6dbc0b4b5c7b5",
+      "sourcePath": "skills/hexagonal-architecture",
+      "checksum": "sha256:22ab5654b577b9f70e9754dcbb35b775abafb8291be00216b1ca5a85f96a4b9f"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+version: 1
+repos:
+  - repo: git@github.com:koimiyovo/claude-skills.git
+    revision: 677070e5e1423fe403def5f7fac6dbc0b4b5c7b5
+    skills:
+      - path: skills
